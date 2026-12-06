@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "Lab1-Remix Personal Portfolio",
+			"path": "."
+		},
+		{
+			"name": "images",
+			"path": "../../Desktop/images"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Lab1-Remix Personal Portfolio"
+	}
+}

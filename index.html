@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakshi's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- The menu bar (navigation bar)-->
+<header>
+  <p class="logo">Sakshi's Portfolio</p>
+  <nav>
+    <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://www.hkr.se/en/course/da558a/" target="_blank" rel="nooppener noreferrer"> Course</a></li>
+    </ul>
+  </nav>
+</header> 
+
+<main>
+<!-- Section for the Home page-->
+<section id="home" class="home-section"> 
+    <div class="home-logo"> 
+      <h1> SAKSHI KASHYAP</h1>
+      <p> PORTFOLIO </p>
+    </div>
+
+</section>
+
+
+<!-- Section for the About me page-->
+<section id="about" class="about-section">
+<div class="about-content">
+  <div class="about-container"> 
+  <img width="300"height="400" class="my-pic" src="images/me.jpg" alt="A picture of me">
+  <div class="text-container">
+  <h2> Hi, welcome to my page!!</h2>
+  <p> My name is <strong> Sakshi</strong> and your are very welcome to <strong>my very first website</strong>.
+      <br></br>Now let me tell you about me! It all started back at my cousin's house where we would play games together on their computer. 
+      A few years later, I would joke with my little brother about how I am gonna become a "hacker". And here I am today studying a Bachelor's in Computer Science, 
+      building my very own portfolio. Outside of coding, I love photography, capturing candid moments that tell a story of their own. <br></br> I chose tech for it's
+      versatility and endless possibilities. Looking ahead in the future I hope to travel the world, and use my development skills to build my own buisness.<br></br>
+      The deeper into the rabbit hole I go, the more is there to discover!
+  </p>
+  <a href="#gallery" class="button"> My gallery</a>
+  <a href="#contact" class="button">My contacts</a> 
+  </div>
+  </div>
+  <div class="about-table">
+  <h3> Programming Languages</h3>
+  <p>I have studied</p>
+  <table>
+  <thead>
+    <tr>
+      <th scope="col">Language</th>
+      <th scope="col">Course</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>JavaScript, HTML & CSS</td>
+      <td>Javascript for web development</td>
+    </tr>
+    <tr>
+      <td>Java</td>
+      <td>Introduktion till objektorienterad programmering </td>
+    </tr>
+    <tr>
+      <td>Haskell</td>
+      <td>Introduktion till funktionell programmering</td>
+    </tr>
+  </tbody>
+  </table>
+  </div>
+</div>
+
+</section> 
+
+<!-- Section for the Creation page -->
+<section id="gallery" class="gallery-section"> 
+  <div class="gallery-logo">
+  <h2>My gallery</h2>
+  </div>
+  <div class="gallery-content"> 
+  <div class="card-container">
+   
+    <div class="card"> 
+      <img class="card-img"src="images/Veil.jpg" alt="Image of a manga">
+    </div>
+
+    <div class="card">
+      <img  class="card-img" src="images/Street.jpeg" alt="Image of a street">
+    </div>
+
+     <div class="card">
+      <img  class="card-img" src="images/mountains.jpg" alt="Image of mountains">
+    </div>
+
+    <div class="card">
+      <img  class="card-img" src="images/food.jpeg" alt="Image of a food">
+    </div>
+
+    <div class="card">
+      <img  class="card-img" src="images/flowers.jpeg" alt="Image of a flower bush">
+    </div>
+
+    <div class="card">
+      <img  class="card-img" src="images/winter.jpeg" alt="Image of sunset in winter">
+    </div>  
+    <div class="card">
+      <img  class="card-img" src="images/Bio.jpeg" alt="Image of a movie theater">
+    </div>
+
+    <div class="card">
+      <img  class="card-img" src="images/Dogs.JPG" alt="Image of a balloon dog">
+    </div> 
+  </div>
+  </div>
+</section>
+
+<!-- Section for the Contact page -->
+<section id="contact" class="contact-section">
+  <h2>Contact Me</h2>
+
+  <div class="contact-container"> 
+  <form action="maltio:sakshi@exampel.com" method="post" enctype="text/plain">
+    <div class="form-group">
+      <label for="name">Name</label>
+    <input type="text" id="name" name="Name" placeholder="Your name" required>
+    </div>
+    
+    <div class="form-group">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="Email" placeholder="your@email.com" required>
+    </div>
+    <div class="form-group">
+    <label for="message">Message</label>
+    <textarea id="message" name="Message" rows="5" placeholder="Write your message..." required></textarea>
+    </div>
+    <button type="submit">Send Message</button>
+  </form>
+  </div>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+  <footer class="footer-site">
+    <div class="footer-content"> 
+      <p class="footer-brand"> Sakshi's Portfolio</p>
+      <nav aria-label="footer-nav"> 
+      <ul class="footer-links"> 
+        <li> <a href="#home">Home</a></li>
+        <li> <a href="#about">About</a></li>
+        <li> <a href="#gallery">Gallery</a></li>
+        <li> <a href="#contact">Contact</a></li>
+      </ul>
+      </nav>
+      <p class="copyright">&copy; 2026 Sakshi. All rights reserved. </p>
+
+
+    </div> 
+  </footer>
+
+
+</body>
+</html> 

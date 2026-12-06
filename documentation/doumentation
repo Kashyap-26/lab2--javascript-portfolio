@@ -1,0 +1,93 @@
+15 nov 
+My process is to move from top to bottm meaning starting with the header, ending with fotter. 
+The problems I've encountred 
+ - Trying to find a color scheme that work for my webpage, and match up with the pictures
+ - adding the pictures and ajusting them 
+ 
+What I've done: 
+- I've structured the webpage into sections using section element and with css added min-height element 
+which assures that the section are divided for the perfect scroll, while also adding a smooth srcoll func, for the sections to scroll smoothly to the designated area in the webpage. 
+
+While trying to make the about med page and with the help of the book it ocurred to me that i could make a stripped pattered with the continner and add a pic and another contianer on top for my intro about myself. 
+
+
+1 dec 
+The problems for Home page:
+- Fixing the menu bar so that it includes list and nav elements 
+Which is now solved, and the menu bar is also accustomed so that it lays under the logo neatly.
+Using the flexwrap, media. With these componets we can wrap the list under the logo. 
+
+- Fixing a good headline on the pic of the homepage 
+The problem is yet not fixed but we will be moving on to the about med section 
+-- Conclusion is that there shall be no text on the home page
+
+Section About me page : 
+- Adjust the container or cards into 2 cards and use the same concept for the creations, to display more of my hobbies and others. 
+- Write a biography about a childhood memory - sitting at my cousins comouter and palying games 
+                          a moment that lead to this - while sitting there and playing games and hearing them talk 
+                          about how they also learing about bcs and personaly now it more because it a job which I can work from anyware in the work be it japan or antartia or india and hawaii (want to include how diverse it is)
+                         future goal with personal reason - as I said it a diverse work and I want to travel the work and Japan has also been a destionation where a lot of tech is visible but aslo of the diversity of this work, learing coding languages i can make my own website for my future buisness. 
+
+
+                        It all started back at my cousin's house where we would play games together on their computer and a few years back where I would joke with my brother that I am gonna become a "hacker". 
+                        And here I am today a Bachelor in Computer Science student. Working on my very own portfolio. But outside of coding I love to take photography everything, capcutring the very moment, that tells stories about the very moment. 
+                        My biggest reason for chosing to major in Techology is for it's versitaly and diversity. as I said it a diverse work and I want to travel the work and Japan has also been a destionation where a lot of tech is visible but aslo of the diversity of this work, learing coding languages i can make my own website for my future buisness
+                        The deeper into the rabait hole I go the more intresset stuff i get to learn. 
+
+
+
+Section Creations pages or More about me: 
+- Add this ram thingi and explain myself a bit more and my hobbies where I'm from and where I wnat to be. 
+
+3 dec 
+Found a great website for making stripped backgrounds using linear-gradiant 
+https://blog.logrocket.com/5-ways-implement-striped-background-css-only/
+june 20, 2023 av Oscar Jite-Orimiono, rubrik: 5 ways to implement a striped background with CSS only
+repeating-linear-gradient() striped background
+
+- Fixing the striped backgorund 
+So instead of implemening div-containers, I am now using the repeating-linear-gradiant to produce a stripped pattern from 
+5 ways to implement a strippes background with CSS only (Oscar Jite-Orimiono). 
+
+- Add cta buttton on the about page for people to click to my crations och hibbies or contact 
+
+- About profile made with help of : Build a personal website with Html & CSS (Beginner crach course) by coding2GO  
+
+4 dec 
+- source for making the card component: How to make card in html and css | card design in css by Learn web on youtube 
+
+- Problem with the banner for the webiste 
+Reagarding the banner it was hard, but after lots of trials and help from ai i got a banner that is visable on both phone screens and desktop with the whole banner (journalpage) being on full display. Which also looks really nicely with the navigation bar, as I thought of having the pic in the header but decided on having the banner pic as a section in the body part instead. 
+
+Conclusion : everything now looks perfectly on the phone as well as the desktop which now only leaves the creation (gallery) part and the contact part where I'll be including the table for contacting me for question for reachin out to me. 
+Last but not least a fotter with a copywrite
+
+
+Conslusion for creation page : ADD MORE PIC so it looks fuller like a gallery !!!
+
+
+- Creating Responsive CSS Cards | Card Design HTM & CSS by labweb for fixing the cards in the creation 
+
+
+
+5 dec 
+Adding the finish touchess to the portfolo 
+1. 
+
+
+https://www.youtube.com/watch?v=ZPMtug9qExk
+https://www.youtube.com/watch?v=nkZz9DOBzBI
+
+
+
+
+
+
+
+
+
+
+
+
+
+
