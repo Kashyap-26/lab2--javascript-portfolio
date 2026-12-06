@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sakshi's Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script defer src=".index.js"></script>
 </head>
 <body>
 
@@ -146,6 +147,52 @@
   </form>
   </div>
 
+</section>
+
+<section class="feedback-section"> 
+  <div class="feedback-container"> 
+    <form id="form" action="/">
+      <h1>My Portfolio Feedback</h1>
+        <div class="input-control"> 
+          <label for="fullname">Full Name</label>
+          <input id="fullname" name="fullname" type="text">
+          <div class="error"></div>
+        </div>
+
+        <div class="input-control"> 
+          <label for="email">Email</label> 
+          <input id="email" name="email" type="email">    
+          <div class="error"></div> 
+        </div>
+
+         <div class="input-control"> 
+          <label for="topic">Topic of interest</label> 
+          <input id="topic" name="topic">
+          <select id="topic">
+            <option value="">Choose an option</option>
+            <option value="web-development">Web-development</option>
+            <option value="java">Java</option>
+            <option value="haskell">Haskell</option>
+          </select>    
+          <div class="error"></div> 
+        </div>
+
+         <div class="input-control"> 
+          <label for="comment">Comment</label> 
+          <input id="comment" name="comment" rows="4">    
+          <div class="error"></div> 
+        </div>
+
+         <div class="input-control"> 
+          <label for="website">Website</label> 
+          <input id="website" name="website" type="url">    
+          <div class="error"></div> 
+        </div>
+
+        <button type="submit">Submit</button>
+        <button type="submit">Clear</button>
+    </form>
+  </div>
 </section>
 
 </main>

@@ -78,7 +78,48 @@ Adding the finish touchess to the portfolo
 https://www.youtube.com/watch?v=ZPMtug9qExk
 https://www.youtube.com/watch?v=nkZz9DOBzBI
 
+Development Documentation 
 
+1. Design iteration log 300-400 words
+- Describe your initial idea and the intended audience or purpose. 
+The initial desgin for the website was to showcase my hobbies, through a gallery. A simple first website where it was to look at and easy to handle for every age group. 
+
+
+- Explain at leat two design changes you made and why the later choice was better. 
+1. Choosing the right color cordinates for the website was a challeange which was changed a lot throughout the making of the website. 
+2. I wanted to make a simple website, and also add intrecet background colors and patterns for the pop of color, as well as showcasing what I have learnt thorughout making the website. 
+The stripped pattern that I have added as my main banner. It initialy started as a div container, with multiple div contianer inside (Html, css & javascript). But I changed that to Oscar Jite-Orimiono linear- gradient stripped pattern. The problems with that pattern occured that i hade to add z-index, adjust the positon of the container and manintaing the container became hard and clutter like in the inder.html file. 
+
+ 
+- Include one dated sketch or early screenshot from your own process. 
+This screenchot shows the begining of the site. I just leart how to divide and add color to the differnt height of the sections that I hade created. 
+
+
+2. Three technical challenges 
+- identify three specific problems you encountered 
+1. Finding fitting colors for the website. Trying to make the website look appealing was hard. 
+2. Deciding on what patterns to use for what page, as I wanted pattern in the background 
+3. structuring the web, what should be shown first. 
+
+- For each problem, explain what you tried, what you solved it and what you learned.
+1. To find the fitting colors I used a web named coolors, which has a lot of colorcombinations to use from, and with also change the colors, mixing and mathching I came to have the color that I have now, with others perspectiv also. 
+
+2. I wanted to do intrecet design but that would make the website expecience to obearing and not pleasent. 
+
+3. I went back and forth with how the things looked and asked for others opinion on how this looks to them 
+- Making the menu bar into a drop down but I wanted to have it as it is as, adds more character.
+
+
+- Include a short code snipped or dated screenshot where it helps show the solution. 
+Add the div contianer for the stripped pattern 
+
+3. Personal reflection 
+- What surprised you while building the site?
+When I was finished with how I wanted eveything to be I checked how it would work in my phone, and to my surprise it looked horribel at first, there was no strukture, the content in the sections, the height that I hade decided for the each section were overlaying over other section. So I set the fixed height into min-heigh=100vh which helped have the content of each section in the desginated height for both a desktop as well as a phone. 
+
+- Which CSS property or technique caussed the most difficulty, and why?
+
+- How is the final portfolio differnt from your first idea?
 
 
 
