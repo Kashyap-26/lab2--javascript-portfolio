@@ -8,13 +8,6 @@ const clearBtn = document.getElementById('clear-btn');
 const charCount = document.getElementById('char-count')
 const formStatus = document.getElementById('form-status');
 
-form.addEventListener('submit', e => {
-    e.preventDefault();
-
-    validateInputs();
-
-});
-
 const setError = (element, message) => {
     const inputControl = element.parentElement;
     const errorDisplay = inputControl.querySelector('.error');
@@ -89,7 +82,7 @@ const validateInputs = () => {
     if(commentValue === '') {
         setError(comment, 'Comment is required');
     } else if(commentValue.length < MIN_COMMENT_LENGTH){
-        setError('Comment must be at least ${MIN_COMMENT_LENGTH} characters');
+        setError(comment, 'Comment must be at least ${MIN_COMMENT_LENGTH} characters');
     } else {
         setSuccess(comment);
     }
@@ -102,3 +95,51 @@ const validateInputs = () => {
         setSuccess(website);
     }
 };
+
+const hasAnyError = () => {
+    return form.querySelectorALL('.input-controll.error').length > 0;
+};
+
+form.addEventListener('submit', e => {
+    e.preventDefault();
+    validateInputs();
+
+    if(!formStatus) return;
+
+    if(hasAnyError()){
+        formStatus.innerText = 'Please fix the highlighted feild before sending.';
+        formStatus.classList.add('error');
+        formStatus.classList.remove('success');
+        return;
+    }
+
+    formStatus.innerText = "Thanks for your feedback, [Full Name]!"
+    formStatus.classList.add('success');
+    formStatus.classList.remove('error');
+});
+
+const resetValidationStatus = () => {
+    const controls = form.querySelectorAll('.input-control');
+    controls.forEach(control => {
+        control.classList.remove('error', 'success');
+        const errorDisplay = control.querySelector('.error');
+        if (errorDisplay) {
+            errorDisplay.innerText('');
+        }
+    });
+}
+
+clearBtn.addEventListener('click', () => {
+    form.reset();
+    resetValidationStates();
+
+    if (charCount) {
+        charCount.innerText = `0 / ${MIN_COMMENT_LENGTH} characters minimum`;
+        charCount.classList.remove('valid');
+    }
+
+    if (formStatus) {
+        formStatus.innerText = '';
+        formStatus.classList.remove('error', 'success');
+    }
+});
