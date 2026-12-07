@@ -389,7 +389,7 @@ th {
   width: 100%;
 }
 
-.form button#clear-btn {
+#form button#clear-btn {
   background-color: #64748b;
 }
 
@@ -437,35 +437,43 @@ th {
   border-color: #09c372;
 }
 
-.input-control.error input
+.input-control.error input,
 .input-control.error select,
 .input-control.error textarea{
   border-color: #ff3860;
 }
 
-.char-count {
+#char-count {
   margin: 4px 0 2px;
   font-size: 11px;
   color: #ff3860;
 }
 
-.char-count.is-valid {
+#char-count.valid {
   color: #09c372;
 }
 
 .input-control .error{
-  border-color: #ff3860;
+  color: #ff3860;
   font-size: 11px;
   min-height: 16px;
   margin-top: 3px;
 }
-
+/*fixa så at*/
 #form.status {
   margin-top: 10px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   color: #09c372;
   min-height: 18px;
+}
+
+#form-status.error {
+  color: #ff3860;
+}
+
+#form-status.success {
+  color: #09c372;
 }
 
 /*********** Fotter ***************/

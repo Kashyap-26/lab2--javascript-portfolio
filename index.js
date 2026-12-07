@@ -8,6 +8,8 @@ const clearBtn = document.getElementById('clear-btn');
 const charCount = document.getElementById('char-count')
 const formStatus = document.getElementById('form-status');
 
+let statusTimeoutID;
+
 const setError = (element, message) => {
     const inputControl = element.parentElement;
     const errorDisplay = inputControl.querySelector('.error');
@@ -82,7 +84,7 @@ const validateInputs = () => {
     if(commentValue === '') {
         setError(comment, 'Comment is required');
     } else if(commentValue.length < MIN_COMMENT_LENGTH){
-        setError(comment, 'Comment must be at least ${MIN_COMMENT_LENGTH} characters');
+        setError(comment, `Comment must be at least ${MIN_COMMENT_LENGTH} characters`);
     } else {
         setSuccess(comment);
     }
@@ -97,7 +99,28 @@ const validateInputs = () => {
 };
 
 const hasAnyError = () => {
-    return form.querySelectorALL('.input-controll.error').length > 0;
+    return form.querySelectorAll('.input-control.error').length > 0;
+};
+
+const resetValidationStates = () => {
+    const controls = form.querySelectorAll('.input-control');
+    controls.forEach(control => {
+        control.classList.remove('error', 'success');
+        const errorDisplay = control.querySelector('.error');
+        if (errorDisplay) {
+            errorDisplay.innerText = '';
+        }
+    });
+}
+
+const resetFormUi = () => {
+    form.reset();
+    resetValidationStates();
+
+    if (charCount) {
+        charCount.innerText = `0 / ${MIN_COMMENT_LENGTH} characters minimum`;
+        charCount.classList.remove('valid');
+    }
 };
 
 form.addEventListener('submit', e => {
@@ -106,40 +129,36 @@ form.addEventListener('submit', e => {
 
     if(!formStatus) return;
 
+    clearTimeout(statusTimeoutID);
+
     if(hasAnyError()){
-        formStatus.innerText = 'Please fix the highlighted feild before sending.';
+        formStatus.innerText = `Please fix the highlighted feild before sending.`;
         formStatus.classList.add('error');
         formStatus.classList.remove('success');
         return;
     }
 
-    formStatus.innerText = "Thanks for your feedback, [Full Name]!"
+    const submittedName = fullname.value.trim();
+    formStatus.innerText =  `Thanks for your feedback, ${submittedName}!`
     formStatus.classList.add('success');
     formStatus.classList.remove('error');
+
+    resetFormUi();
+
+    statusTimeoutId = setTimeout(() => {
+        formStatus.innerText = '';
+        formStatus.classList.remove('success', 'error');
+    }, 4000);
 });
 
-const resetValidationStatus = () => {
-    const controls = form.querySelectorAll('.input-control');
-    controls.forEach(control => {
-        control.classList.remove('error', 'success');
-        const errorDisplay = control.querySelector('.error');
-        if (errorDisplay) {
-            errorDisplay.innerText('');
-        }
-    });
-}
-
 clearBtn.addEventListener('click', () => {
-    form.reset();
-    resetValidationStates();
-
-    if (charCount) {
-        charCount.innerText = `0 / ${MIN_COMMENT_LENGTH} characters minimum`;
-        charCount.classList.remove('valid');
-    }
+    clearTimeout(statusTimeoutID);
+    resetFormUi();
 
     if (formStatus) {
         formStatus.innerText = '';
         formStatus.classList.remove('error', 'success');
     }
 });
+
+
