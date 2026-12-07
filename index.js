@@ -1,8 +1,12 @@
 const form = document.getElementById('form');
 const fullname = document.getElementById('fullname')
 const email = document.getElementById('email');
+const topic = document.getElementById('topic')
 const comment = document.getElementById('comment');
 const website = document.getElementById('website');
+const clearBtn = document.getElementById('clear-btn');
+const charCount = document.getElementById('char-count')
+const formStatus = document.getElementById('form-status');
 
 form.addEventListener('submit', e => {
     e.preventDefault();
@@ -15,7 +19,7 @@ const setError = (element, message) => {
     const inputControl = element.parentElement;
     const errorDisplay = inputControl.querySelector('.error');
 
-    errorDisplay.innerText = 'message';
+    errorDisplay.innerText = message;
     inputControl.classList.add('error');
     inputControl.classList.remove('success');
 }
@@ -23,7 +27,8 @@ const setError = (element, message) => {
 const setSuccess = element => {
     const inputControl = element.parentElement;
     const errorDisplay = inputControl.querySelector('.error');
-    errorDisplay.innerText = message;
+
+    errorDisplay.innerText = '';
     inputControl.classList.add('success');
     inputControl.classList.remove('error');
 }

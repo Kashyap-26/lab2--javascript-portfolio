@@ -378,7 +378,7 @@ th {
   gap: 10px;
   margin-top: 10px;
 }
-/*behöver lägga till mellanrum mellan the button*/
+
 #form button {
   padding: 10px 14px;
   color:white;
@@ -422,6 +422,7 @@ th {
   background-color: white;
   transition: border-color 0.2s ease;
 }
+
 .input-control input:focus-visible, 
 .input-control select:focus-visible,
 .input-control textarea:focus-visible {
@@ -429,12 +430,6 @@ th {
   border-color: #2692D5;
   box-shadow: 0 0 0 2px rgba(38, 146, 213, 0.25);
 }
-
-
-/*
-.input-control input:focus {
-  outline: 0;
-}*/
 
 .input-control.success input,
 .input-control.success select,
