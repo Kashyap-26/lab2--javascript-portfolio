@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sakshi's Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <script defer src=".index.js"></script>
+    <script defer src="index.js"></script>
 </head>
 <body>
 
@@ -151,46 +151,49 @@
 
 <section class="feedback-section"> 
   <div class="feedback-container"> 
-    <form id="form" action="/">
+    <form id="form" action="/" novalidate>
       <h1>My Portfolio Feedback</h1>
+
         <div class="input-control"> 
           <label for="fullname">Full Name</label>
-          <input id="fullname" name="fullname" type="text">
-          <div class="error"></div>
+          <input id="fullname" name="fullname" type="text" aria-describedby="fullname-error">
+          <div id="fullname-error" class="error" aria-live="polite"></div>
         </div>
 
         <div class="input-control"> 
           <label for="email">Email</label> 
-          <input id="email" name="email" type="email">    
-          <div class="error"></div> 
+          <input id="email" name="email" type="email" aria-describedby="email-error">    
+          <div id="email-error" class="error" aria-live="polite"></div> 
         </div>
 
          <div class="input-control"> 
           <label for="topic">Topic of interest</label> 
-          <input id="topic" name="topic">
-          <select id="topic">
+          <select id="topic" name="topic" aria-describedby="topic-error">
             <option value="">Choose an option</option>
             <option value="web-development">Web-development</option>
             <option value="java">Java</option>
             <option value="haskell">Haskell</option>
           </select>    
-          <div class="error"></div> 
+          <div id="topic-error" class="error" aria-live="polite"></div> 
         </div>
 
          <div class="input-control"> 
           <label for="comment">Comment</label> 
-          <input id="comment" name="comment" rows="4">    
-          <div class="error"></div> 
+          <textarea id="comment" name="comment" rows="4" aria-describedby="char-count comment-error"></textarea>   
+          <p id="char-count" aria-live="polite">0 / 15 characters minimum</p>
+          <div id="comment-error" class="error" aria-live="polite"></div> 
         </div>
 
          <div class="input-control"> 
           <label for="website">Website</label> 
-          <input id="website" name="website" type="url">    
-          <div class="error"></div> 
+          <input id="website" name="website" type="url" aria-describedby="website-error">    
+          <div id="website-error" class="error" aria-live="polite"></div> 
         </div>
 
         <button type="submit">Submit</button>
-        <button type="submit">Clear</button>
+        <button type="button" id="clear-btn">Clear</button>
+
+        <p id="form-status" aria-live="polite"></p>
     </form>
   </div>
 </section>

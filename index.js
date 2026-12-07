@@ -15,7 +15,7 @@ const setError = (element, message) => {
     const inputControl = element.parentElement;
     const errorDisplay = inputControl.querySelector('.error');
 
-    errorDisplay.innerText = message;
+    errorDisplay.innerText = 'message';
     inputControl.classList.add('error');
     inputControl.classList.remove('success');
 }
@@ -43,7 +43,7 @@ const validateInputs = () => {
         setSuccess(fullname);
     }
 
-    if(email === '') {
+    if(emailValue === '') {
         setError(email, 'Email is required');
     } else if (!isValidEmail(emailValue)) {
         setError(email, 'Provid a valid email adress');
