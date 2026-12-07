@@ -14,16 +14,17 @@
   <p class="logo">Sakshi's Portfolio</p>
   <nav>
     <ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#gallery">Gallery</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="https://www.hkr.se/en/course/da558a/" target="_blank" rel="nooppener noreferrer"> Course</a></li>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://www.hkr.se/en/course/da558a/" target="_blank" rel="nooppener noreferrer"> Course</a></li>
     </ul>
   </nav>
 </header> 
 
 <main>
+
 <!-- Section for the Home page-->
 <section id="home" class="home-section"> 
     <div class="home-logo"> 
@@ -38,22 +39,24 @@
 <section id="about" class="about-section">
 <div class="about-content">
   <div class="about-container"> 
-  <img width="300"height="400" class="my-pic" src="images/me.jpg" alt="A picture of me">
+    <img width="300"height="400" class="my-pic" src="images/me.jpg" alt="A picture of me">
   <div class="text-container">
   <h2> Hi, welcome to my page!!</h2>
-  <p> My name is <strong> Sakshi</strong> and your are very welcome to <strong>my very first website</strong>.
+    <p> My name is <strong> Sakshi</strong> and your are very welcome to <strong>my very first website</strong>.
       <br></br>Now let me tell you about <strong>me!</strong> It all started back at my cousin's house where we would play games together on their computer. A few years later, I would joke with my little brother about how I am 
       gonna become a "hacker". And here I am today studying a Bachelor's in Computer Science, building my very own portfolio. Outside of coding, I love photography, capturing candid moments that tell a story of their own. <br></br> 
       I chose tech for it'sversatility and endless possibilities. Looking ahead in the future I hope to travel the world, and use my development skills to build my own buisness.<br></br>
       The deeper into the rabbit hole I go, the more is there to discover!
-  </p>
+    </p>
   <a href="#gallery" class="button"> My gallery</a>
   <a href="#contact" class="button">My contacts</a> 
   </div>
-  </div>
+</div>
+
   <div class="about-table">
   <h3> Programming Languages</h3>
-  <p>I have studied</p>
+    <p>I have studied</p>
+
   <table>
   <thead>
     <tr>
@@ -78,24 +81,24 @@
   </table>
   </div>
 </div>
-
 </section> 
 
 <!-- Section for the Creation page -->
 <section id="gallery" class="gallery-section"> 
   <div class="gallery-logo">
-  <h2>My gallery</h2>
+    <h2>My gallery</h2>
   </div>
+  
   <div class="gallery-content"> 
-  <div class="card-container">
+    <div class="card-container">
    
-    <div class="card"> 
-      <img class="card-img"src="images/Veil.jpg" alt="Image of a manga">
-    </div>
+      <div class="card"> 
+        <img class="card-img"src="images/Veil.jpg" alt="Image of a manga">
+      </div>
 
-    <div class="card">
-      <img  class="card-img" src="images/Street.jpeg" alt="Image of a street">
-    </div>
+      <div class="card">
+        <img  class="card-img" src="images/Street.jpeg" alt="Image of a street">
+      </div>
 
      <div class="card">
       <img  class="card-img" src="images/mountains.jpg" alt="Image of mountains">
@@ -119,7 +122,8 @@
     <div class="card">
       <img  class="card-img" src="images/Dogs.JPG" alt="Image of a balloon dog">
     </div> 
-  </div>
+
+    </div>
   </div>
 </section>
 
@@ -128,26 +132,29 @@
   <h2>Contact Me</h2>
 
   <div class="contact-container"> 
-  <form action="maltio:sakshi@exampel.com" method="post" enctype="text/plain">
-    <div class="form-group">
-      <label for="name">Name</label>
-    <input type="text" id="name" name="Name" placeholder="Your name" required>
-    </div>
+    <form action="maltio:sakshi@exampel.com" method="post" enctype="text/plain">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="Name" placeholder="Your name" required>
+      </div>
     
-    <div class="form-group">
-    <label for="contact-email">Email</label>
-    <input type="email" id="contact-email" name="Email" placeholder="your@email.com" required>
-    </div>
-    <div class="form-group">
-    <label for="message">Message</label>
-    <textarea id="message" name="Message" rows="5" placeholder="Write your message..." required></textarea>
-    </div>
-    <button type="submit">Send Message</button>
-  </form>
-  </div>
+      <div class="form-group">
+        <label for="contact-email">Email</label>
+        <input type="email" id="contact-email" name="Email" placeholder="your@email.com" required>
+      </div>
 
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="Message" rows="5" placeholder="Write your message..." required></textarea>
+      </div>
+    
+      <button type="submit">Send Message</button>
+  
+    </form>
+  </div>
 </section>
 
+<!--   Section for the feedback form -->
 <section class="feedback-section"> 
   <div class="feedback-container"> 
     <form id="form" action="/" novalidate>
@@ -155,20 +162,20 @@
 
         <div class="input-control"> 
           <label for="fullname">Full Name</label>
-          <input id="fullname" name="fullname" type="text" aria-describedby="fullname-error">
+          <input id="fullname" name="fullname" type="text" aria-describedby="fullname-error" placeholder="e.g Nora Smith" required>
           <div id="fullname-error" class="error" aria-live="polite"></div>
         </div>
 
         <div class="input-control"> 
           <label for="email">Email</label> 
-          <input id="email" name="email" type="email" aria-describedby="email-error">    
+          <input id="email" name="email" type="email" aria-describedby="email-error" placeholder="e.g nora@example.com" required>    
           <div id="email-error" class="error" aria-live="polite"></div> 
         </div>
 
          <div class="input-control"> 
           <label for="topic">Topic of interest</label> 
           <select id="topic" name="topic" aria-describedby="topic-error">
-            <option value="">Choose an option</option>
+            <option value="">Select a topic...</option>
             <option value="web-development">Web-development</option>
             <option value="java">Java</option>
             <option value="haskell">Haskell</option>
@@ -178,14 +185,14 @@
 
          <div class="input-control"> 
           <label for="comment">Comment</label> 
-          <textarea id="comment" name="comment" rows="4" aria-describedby="char-count comment-error"></textarea>   
-          <p id="char-count" aria-live="polite">0 / 15 characters minimum</p>
+          <textarea id="comment" name="comment" rows="4" aria-describedby="char-count comment-error" placeholder="Share your thoughts..." required></textarea>   
+          <p id="char-count" aria-live="polite">0 / 15</p>
           <div id="comment-error" class="error" aria-live="polite"></div> 
         </div>
 
          <div class="input-control"> 
           <label for="website">Website</label> 
-          <input id="website" name="website" type="url" aria-describedby="website-error">    
+          <input id="website" name="website" type="url" aria-describedby="website-error" placeholder="e.g https://www.example.com" required>    
           <div id="website-error" class="error" aria-live="polite"></div> 
         </div>
 
@@ -201,23 +208,23 @@
 </main>
 
 <!-- Footer -->
-  <footer class="footer-site">
-    <div class="footer-content"> 
-      <p class="footer-brand"> Sakshi's Portfolio</p>
+<footer class="footer-site">
+  <div class="footer-content"> 
+    <p class="footer-brand"> Sakshi's Portfolio</p>
       <nav aria-label="footer-nav"> 
-      <ul class="footer-links"> 
-        <li> <a href="#home">Home</a></li>
-        <li> <a href="#about">About</a></li>
-        <li> <a href="#gallery">Gallery</a></li>
-        <li> <a href="#contact">Contact</a></li>
-      </ul>
+        <ul class="footer-links"> 
+          <li> <a href="#home">Home</a></li>
+         <li> <a href="#about">About</a></li>
+          <li> <a href="#gallery">Gallery</a></li>
+          <li> <a href="#contact">Contact</a></li>
+        </ul>
       </nav>
-      <p class="copyright">&copy; 2026 Sakshi. All rights reserved. </p>
+      
+    <p class="copyright">&copy; 2026 Sakshi. All rights reserved. </p>
 
 
-    </div> 
-  </footer>
-
+  </div> 
+</footer>
 
 </body>
 </html> 

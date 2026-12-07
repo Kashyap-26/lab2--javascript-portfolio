@@ -168,10 +168,9 @@ h2 {
   color:white;
   background-color: palevioletred;
   padding: .75em 1.25em;
-  border-radius: .5em;
+  border-radius: 10px;
   font-weight: 600;
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  
 }
  h2,h3, p{
   text-align: center;
@@ -257,6 +256,7 @@ th {
   width: 100%;
   height: auto;
   object-fit: cover;
+  border-radius: 5px;
 }
 
 .card-container p {
@@ -294,9 +294,17 @@ th {
   gap: 12px;
 }
 
-.contact-container label {
-  font-weight: bold;
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+}
+
+.form-group label {
+  font-weight: 600;
   color: #2692D5;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .contact-container input,
@@ -307,6 +315,7 @@ th {
   border-radius: 6px;
   font-family: inherit;
   font-size: 1rem;
+  box-sizing: border-box;
 }
 
 .contact-container input:focus,
@@ -332,13 +341,11 @@ th {
 }
 
 
-
-
 /************* Feedback ***********/
+
 .feedback-section{
   background-color: #2692D5;
   min-height: 100vh;
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -347,30 +354,22 @@ th {
   box-sizing: border-box;
 }
 
+.feedback-section h1 {
+  color: #2692d5;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding: 20px 10px;
+  font-size: 31px;   /* SEED CONSTRAINT*/
+  text-align: center;
+}
+
 .feedback-container {
   width:100%;
-  max-width:500px;
-  /*margin: 20vh auto 0 auto;*/
+  max-width:660px;
   padding: 20px;
   background-color: whitesmoke;
   border-radius: 10px;
   font-size: 12px;
   box-sizing: border-box;
-}
-/*
-#form {
-  width:300px;
-  margin: 20vh auto 0 auto;
-  padding: 20px;
-  background-color: whitesmoke;
-  border-radius: 10px;
-  font-size: 12px;
-}*/
-
-#form h1 {
-  color: #2692D5;
-  text-align: center;
-  margin-top: 0;
 }
 
 .form-actions {
@@ -387,6 +386,8 @@ th {
   border-radius: 5px;
   cursor: pointer;
   width: 100%;
+  font-size: 15px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 #form button#clear-btn {
@@ -406,6 +407,10 @@ th {
 
 .input-control label {
   margin-bottom: 4px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2692d5;
 }
 
 .input-control input,
@@ -416,7 +421,7 @@ th {
   display: block;
   font-family: inherit;
   font-size: 12px;
-  padding: 10px;
+  padding: 13px;
   width: 100%;
   box-sizing: border-box;
   background-color: white;
@@ -444,14 +449,12 @@ th {
 }
 
 #char-count {
+  color:#64748b;
   margin: 4px 0 2px;
   font-size: 11px;
-  color: #ff3860;
+  text-align: right;
 }
 
-#char-count.valid {
-  color: #09c372;
-}
 
 .input-control .error{
   color: #ff3860;
@@ -459,21 +462,31 @@ th {
   min-height: 16px;
   margin-top: 3px;
 }
-/*fixa så at*/
+
 #form.status {
-  margin-top: 10px;
+  margin-top: 24px;
   font-size: 15px;
   font-weight: 600;
-  color: #09c372;
-  min-height: 18px;
-}
-
-#form-status.error {
-  color: #ff3860;
+  min-height: 20px;
 }
 
 #form-status.success {
   color: #09c372;
+  font-size: 16px;
+}
+
+#form-status.error {
+  color: #ff3860;
+  font-size: 14px;
+}
+
+#feedback-form,
+#feedback-form input,
+#feedback-form textarea,
+#feedback-form select,
+#feedback-form button,
+#form-status {
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 /*********** Fotter ***************/
