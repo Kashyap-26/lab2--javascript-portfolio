@@ -8,7 +8,9 @@ const clearBtn = document.getElementById('clear-btn');
 const charCount = document.getElementById('char-count')
 const formStatus = document.getElementById('form-status');
 
-let statusTimeoutID;
+const MIN_COMMENT_LENGTH = 15;
+let statusTimeoutId;
+
 
 const setError = (element, message) => {
     const inputControl = element.parentElement;
@@ -19,6 +21,7 @@ const setError = (element, message) => {
     inputControl.classList.remove('success');
 };
 
+
 const setSuccess = element => {
     const inputControl = element.parentElement;
     const errorDisplay = inputControl.querySelector('.error');
@@ -27,80 +30,114 @@ const setSuccess = element => {
     inputControl.classList.add('success');
     inputControl.classList.remove('error');
 };
-/*Add live character counter for comment textarea*/
-const MIN_COMMENT_LENGTH = 15;
+
 
 const updateCharCount = () => {
     if (!charCount) return;
 
     const length = comment.value.trim().length;
-    charCount.innerText = `${length} / ${MIN_COMMENT_LENGTH} charachers minimum`;
+    charCount.innerText = `${length} / ${MIN_COMMENT_LENGTH} characters minimum`;
     charCount.classList.toggle('valid', length >= MIN_COMMENT_LENGTH);
 };
 
 comment.addEventListener('input', updateCharCount);
+
+
+const validateFullName = () => {
+    const value = fullname.value.trim();
+    const nameRegex = /^[\p{L}\s'-]+$/u;
+
+    if (value === '') {
+        setError(fullname, 'Full name is required');
+        return false;
+    }
+    if (value.length < 2) {
+        setError(fullname, 'Full name must be at least 2 characters');
+        return false;
+    }
+    if (!nameRegex.test(value)) {
+        setError(fullname, 'Use letters, spaces, apostrophes, or hyphens only');
+        return false;
+    }
+
+    setSuccess(fullname);
+    return true;
+};
+
 
 const isValidEmail = emailValue => {
     const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
     return re.test(emailValue);
 };
 
-const isValidUrl = urlValue => {
-    try {
-        const prased = new URL(urlValue);
-        return prased.protocol === 'http:' || prased.protocol === 'https:';
-    } catch{
-        return false;
-    }
-};
+const validateEmail = () => {
+    const value = email.value.trim();
 
-const validateInputs = () => {
-    const fullnameValue = fullname.value.trim();
-    const emailValue = email.value.trim();
-    const topicValue = topic.value.trim();
-    const commentValue = comment.value.trim();
-    const websiteValue = website.value.trim();
-
-    if(fullnameValue === '') {
-        setError(fullname, 'Full name is required');
-    } else {
-        setSuccess(fullname);
-    }
-
-    if(emailValue === '') {
+    if (value === '') {
         setError(email, 'Email is required');
-    } else if (!isValidEmail(emailValue)) {
-        setError(email, 'Provide a valid email adress');
-    } else {
-        setSuccess(email);
-    }
+        return false;
+    } 
+    if (!isValidEmail(value)) {
+        setError(email, 'Provide a valid email address');
+        return false; 
+    } 
 
-    if(topicValue === '') {
+    setSuccess(email);
+    return true; 
+};
+
+
+const validateTopic = () => {
+    const value = topic.value.trim();
+
+    if(value === '') {
         setError(topic, 'Please select a topic');
-    } else{
-        setSuccess(topic);
-    }
+        return false;
+    } 
+    
+    setSuccess(topic);
+    return true;
+};
 
-    if(commentValue === '') {
+
+const validateComments = () => {
+    const value = comment.value.trim();
+
+    if(value === '') {
         setError(comment, 'Comment is required');
-    } else if(commentValue.length < MIN_COMMENT_LENGTH){
+        return false;
+    } 
+    
+    if(value.length < MIN_COMMENT_LENGTH){
         setError(comment, `Comment must be at least ${MIN_COMMENT_LENGTH} characters`);
-    } else {
-        setSuccess(comment);
-    }
+        return false;
+    } 
 
-    if(websiteValue === '') {
+     setSuccess(comment);
+     return true;
+    
+};
+
+
+const validateWebsite = () => {
+   const value = website.value.trim();
+
+    if(value === '') {
         setSuccess(website);
-    } else if(!isValidUrl(websiteValue)) {
+        return true;
+    } 
+    
+    if(!website.checkValidity()) {
         setError(website, 'Provide a valid URL');
-    } else {
-        setSuccess(website);
-    }
+        return false;
+    } 
+    
+    setSuccess(website);
+    return true;
+
 };
 
-const hasAnyError = () => {
-    return form.querySelectorAll('.input-control.error').length > 0;
-};
+
 
 const resetValidationStates = () => {
     const controls = form.querySelectorAll('.input-control');
@@ -113,7 +150,8 @@ const resetValidationStates = () => {
     });
 }
 
-const resetFormUi = () => {
+
+const resetForm = () => {
     form.reset();
     resetValidationStates();
 
@@ -123,16 +161,30 @@ const resetFormUi = () => {
     }
 };
 
+
 form.addEventListener('submit', e => {
     e.preventDefault();
     validateInputs();
 
+    const isNameValid = validateFullName();
+    const isEmailValid = validateEmail();
+    const isTopicValid = validateTopic();
+    const isCommentValid = validateComments();
+    const isWebsiteValid = validateWebsite();
+
+    const allValid =
+        isNameValid &&
+        isEmailValid &&
+        isTopicValid &&
+        isCommentValid &&
+        isWebsiteValid;
+
     if(!formStatus) return;
 
-    clearTimeout(statusTimeoutID);
+    clearTimeout(statusTimeoutId);
 
-    if(hasAnyError()){
-        formStatus.innerText = `Please fix the highlighted feild before sending.`;
+    if (!allValid) {
+        formStatus.innerText = `Please fix the highlighted field before sending.`;
         formStatus.classList.add('error');
         formStatus.classList.remove('success');
         return;
@@ -143,7 +195,7 @@ form.addEventListener('submit', e => {
     formStatus.classList.add('success');
     formStatus.classList.remove('error');
 
-    resetFormUi();
+    resetForm();
 
     statusTimeoutId = setTimeout(() => {
         formStatus.innerText = '';
@@ -152,13 +204,14 @@ form.addEventListener('submit', e => {
 });
 
 clearBtn.addEventListener('click', () => {
-    clearTimeout(statusTimeoutID);
-    resetFormUi();
+    clearTimeout(statusTimeoutId);
+    resetForm();
 
     if (formStatus) {
         formStatus.innerText = '';
         formStatus.classList.remove('error', 'success');
     }
 });
+
 
 

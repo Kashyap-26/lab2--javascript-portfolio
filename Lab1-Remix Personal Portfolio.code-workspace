@@ -1,12 +1,7 @@
 {
 	"folders": [
 		{
-			"name": "Lab1-Remix Personal Portfolio",
 			"path": "."
-		},
-		{
-			"name": "images",
-			"path": "../../Desktop/images"
 		}
 	],
 	"settings": {

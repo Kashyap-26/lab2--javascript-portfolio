@@ -1,133 +1,49 @@
-15 nov 
-My process is to move from top to bottm meaning starting with the header, ending with fotter. 
-The problems I've encountred 
- - Trying to find a color scheme that work for my webpage, and match up with the pictures
- - adding the pictures and ajusting them 
- 
-What I've done: 
-- I've structured the webpage into sections using section element and with css added min-height element 
-which assures that the section are divided for the perfect scroll, while also adding a smooth srcoll func, for the sections to scroll smoothly to the designated area in the webpage. 
+### Development Documentation
+1. Design iteration log
 
-While trying to make the about med page and with the help of the book it ocurred to me that i could make a stripped pattered with the continner and add a pic and another contianer on top for my intro about myself. 
+The initial design idea for the website was to build a simple yet intricate website, which was accessible and easy-to-navigate for all age groups. The goal for this very first website was to showcase my photography, and demonstrate my skills in HTML, CSS and JavaScript, and the techniques I have learned throughout making this website.
+The seed constraint that I was given is 31 which has a type number. I have used the seed constraint in my website, in the CSS file as value for the CSS property font-size, which adjust the size of the font. 
 
+One of the major design changes I have made was picking the right color palette for the visuals. In the beginning, I experimented with pastel colors, which would look great with the pictures, but it made parts of the pages look visually overwhelming and it was hard to read. So I changed the color palette into bolder colors and used two colors as accent colors: blue and pink.
 
-1 dec 
-The problems for Home page:
-- Fixing the menu bar so that it includes list and nav elements 
-Which is now solved, and the menu bar is also accustomed so that it lays under the logo neatly.
-Using the flexwrap, media. With these componets we can wrap the list under the logo. 
+Another major design change was including the an intricate design that I wanted to have showcasing my skills in CSS and HTML. The challenge itself was to decide where a certain pattern would look easy on the eye and not overwhelm or overpower what I wanted to show. But also experimenting and finding the right way of making the striped pattern. 
+The initial design for the striped pattern was nesting multiple <div> containers into one <div> container in the HTML-file and then style with positioning a z-index in the CSS-file. Later trying to build the page further, but adding more content on top and adjusting the content inside the container was impossible as the section became cluttered with many <div> containers.
+I researched and decided to showcase the striped pattern that I learned from Jite-Orimiono (2023) as my main banner for the website, instead of it being a background for the other pages.
 
-- Fixing a good headline on the pic of the homepage 
-The problem is yet not fixed but we will be moving on to the about med section 
--- Conclusion is that there shall be no text on the home page
-
-Section About me page : 
-- Adjust the container or cards into 2 cards and use the same concept for the creations, to display more of my hobbies and others. 
-- Write a biography about a childhood memory - sitting at my cousins comouter and palying games 
-                          a moment that lead to this - while sitting there and playing games and hearing them talk 
-                          about how they also learing about bcs and personaly now it more because it a job which I can work from anyware in the work be it japan or antartia or india and hawaii (want to include how diverse it is)
-                         future goal with personal reason - as I said it a diverse work and I want to travel the work and Japan has also been a destionation where a lot of tech is visible but aslo of the diversity of this work, learing coding languages i can make my own website for my future buisness. 
+Figure 1 (2026-11-14) shows an early screenshot of the website, showing the section divisions, background colors before refining and simplifying the color palette.
 
 
-                        It all started back at my cousin's house where we would play games together on their computer and a few years back where I would joke with my brother that I am gonna become a "hacker". 
-                        And here I am today a Bachelor in Computer Science student. Working on my very own portfolio. But outside of coding I love to take photography everything, capcutring the very moment, that tells stories about the very moment. 
-                        My biggest reason for chosing to major in Techology is for it's versitaly and diversity. as I said it a diverse work and I want to travel the work and Japan has also been a destionation where a lot of tech is visible but aslo of the diversity of this work, learing coding languages i can make my own website for my future buisness
-                        The deeper into the rabait hole I go the more intresset stuff i get to learn. 
+2. Three technical challenges.
+
+Problem 1. Nested <div> container striped pattern
+
+I experimented making a striped pattern as background, nesting multiple <div> containers in one single <div> container, and later adjusting the position using the z-index value.
+This resulted in a cluttered section in html, as I continued to build on the background. I tried to adjust the z-index value for each <div> container but there was too much code and a lot of containers in one section.
+The solution for the problem was replacing the nested <div> containers with CSS linear-gradient background pattern, which I learned by Oscar Jite-Orimiono's approach. Which made it easier to stack more content to the background.
+
+Problem 2. Section content overlapping on smaller screens
+
+I started out dividing the website into sections, with height and background color, and while they had perfect height and background color on the desktop screen, the content on the mobile screen overlapped and overflowed into the other sections. Thus the sections were not visible as well as the background color dividing each page.
+The solution was to replace the fixed height: 100vh; value with min-height: 100vh;. The CSS property min-height gives each and every section a minimum height equal to the browser's viewport height which I set to 100vh, allowing the height to expand vertically if the content needed more space, preventing the content in the sections from overlapping on smaller screens.
 
 
+Problem 3. Aligning the navigation bar with the headline.
 
-Section Creations pages or More about me: 
-- Add this ram thingi and explain myself a bit more and my hobbies where I'm from and where I wnat to be. 
-
-3 dec 
-Found a great website for making stripped backgrounds using linear-gradiant 
-https://blog.logrocket.com/5-ways-implement-striped-background-css-only/
-june 20, 2023 av Oscar Jite-Orimiono, rubrik: 5 ways to implement a striped background with CSS only
-repeating-linear-gradient() striped background
-
-- Fixing the striped backgorund 
-So instead of implemening div-containers, I am now using the repeating-linear-gradiant to produce a stripped pattern from 
-5 ways to implement a strippes background with CSS only (Oscar Jite-Orimiono). 
-
-- Add cta buttton on the about page for people to click to my crations och hibbies or contact 
-
-- About profile made with help of : Build a personal website with Html & CSS (Beginner crach course) by coding2GO  
-
-4 dec 
-- source for making the card component: How to make card in html and css | card design in css by Learn web on youtube 
-
-- Problem with the banner for the webiste 
-Reagarding the banner it was hard, but after lots of trials and help from ai i got a banner that is visable on both phone screens and desktop with the whole banner (journalpage) being on full display. Which also looks really nicely with the navigation bar, as I thought of having the pic in the header but decided on having the banner pic as a section in the body part instead. 
-
-Conclusion : everything now looks perfectly on the phone as well as the desktop which now only leaves the creation (gallery) part and the contact part where I'll be including the table for contacting me for question for reachin out to me. 
-Last but not least a fotter with a copywrite
+I wanted a navigation bar and a headline (a logo) which would be placed neatly to make the header area, but getting them to align properly was difficult without breaking the layout.
+I solved this by using the layout model Flexbox, adding the property display: flex; with justify-content: center; and align-items: center; on the header container. Which turned <h1> headline and <nav> links into flex items, making them sit horizontally in a row. Using justify-content controlled their alignment along the main axis, while align-items centered them vertically along the cross axis.
 
 
-Conslusion for creation page : ADD MORE PIC so it looks fuller like a gallery !!!
+3. Personal reflection
+What surprised me the most while building the website was how broken the layout on the smaller screen looked. When I was satisfied with the layout of my website, I wanted to see how
+it looked on my phone. To my surprise, there was no background color dividing the sections, and the content in the sections were overlapping and overflowing into the other section. After that I approached the problem with working hand in hand with a smaller screen as I was further building my website.
+
+The CSS properties, margin and padding, were a bit difficult to use, as I would experiment and see how my content would look visually on the screen. It took me some time to understand when to use/ set a margin outside the border, and when I needed to add space inside the border, meaning set/ use padding. After some trial and error and better understanding the properties I understood how they worked together with each other.
+
+The final portfolio is different in many ways, but also holds the initial idea of the website that I wanted to create. My idea for this website was to be simple yet have intricate designs, which I have achieved, but I would have liked to have more detailed designs to add to make the website more sophisticated. As I have worked more on the website I have come to understand that the simplicity of the final website is very good as it is for a first website.
 
 
-- Creating Responsive CSS Cards | Card Design HTM & CSS by labweb for fixing the cards in the creation 
-
-
-
-5 dec 
-Adding the finish touchess to the portfolo 
-1. 
-
-
-https://www.youtube.com/watch?v=ZPMtug9qExk
-https://www.youtube.com/watch?v=nkZz9DOBzBI
-
-Development Documentation 
-
-1. Design iteration log 300-400 words
-- Describe your initial idea and the intended audience or purpose. 
-The initial desgin for the website was to showcase my hobbies, through a gallery. A simple first website where it was to look at and easy to handle for every age group. 
-
-
-- Explain at leat two design changes you made and why the later choice was better. 
-1. Choosing the right color cordinates for the website was a challeange which was changed a lot throughout the making of the website. 
-2. I wanted to make a simple website, and also add intrecet background colors and patterns for the pop of color, as well as showcasing what I have learnt thorughout making the website. 
-The stripped pattern that I have added as my main banner. It initialy started as a div container, with multiple div contianer inside (Html, css & javascript). But I changed that to Oscar Jite-Orimiono linear- gradient stripped pattern. The problems with that pattern occured that i hade to add z-index, adjust the positon of the container and manintaing the container became hard and clutter like in the inder.html file. 
-
- 
-- Include one dated sketch or early screenshot from your own process. 
-This screenchot shows the begining of the site. I just leart how to divide and add color to the differnt height of the sections that I hade created. 
-
-
-2. Three technical challenges 
-- identify three specific problems you encountered 
-1. Finding fitting colors for the website. Trying to make the website look appealing was hard. 
-2. Deciding on what patterns to use for what page, as I wanted pattern in the background 
-3. structuring the web, what should be shown first. 
-
-- For each problem, explain what you tried, what you solved it and what you learned.
-1. To find the fitting colors I used a web named coolors, which has a lot of colorcombinations to use from, and with also change the colors, mixing and mathching I came to have the color that I have now, with others perspectiv also. 
-
-2. I wanted to do intrecet design but that would make the website expecience to obearing and not pleasent. 
-
-3. I went back and forth with how the things looked and asked for others opinion on how this looks to them 
-- Making the menu bar into a drop down but I wanted to have it as it is as, adds more character.
-
-
-- Include a short code snipped or dated screenshot where it helps show the solution. 
-Add the div contianer for the stripped pattern 
-
-3. Personal reflection 
-- What surprised you while building the site?
-When I was finished with how I wanted eveything to be I checked how it would work in my phone, and to my surprise it looked horribel at first, there was no strukture, the content in the sections, the height that I hade decided for the each section were overlaying over other section. So I set the fixed height into min-heigh=100vh which helped have the content of each section in the desginated height for both a desktop as well as a phone. 
-
-- Which CSS property or technique caussed the most difficulty, and why?
-
-- How is the final portfolio differnt from your first idea?
-
-
-
-Feedback form 
-- the form was created with simialr structure as contact form, with the js it didnt work 
-
-
-
+References 
+Jite-Orimiono, Oscar. (2023, June 20). 5 ways to implement a striped background with CSS only. LogRocket Blog. https://blog.logrocket.com/5-ways-implement-striped-background-css-only/
 
 
 
