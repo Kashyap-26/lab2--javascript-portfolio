@@ -121,11 +121,6 @@ const validateComments = () => {
 
 const validateWebsite = () => {
    const value = website.value.trim();
-
-    if(value === '') {
-        setSuccess(website);
-        return true;
-    } 
     
     if(!website.checkValidity()) {
         setError(website, 'Provide a valid URL');
@@ -164,7 +159,6 @@ const resetForm = () => {
 
 form.addEventListener('submit', e => {
     e.preventDefault();
-    validateInputs();
 
     const isNameValid = validateFullName();
     const isEmailValid = validateEmail();

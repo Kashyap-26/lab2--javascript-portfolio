@@ -1,3 +1,50 @@
-## Lab 2: Interactive Portfolio Enhancements 
-1. Project information 
-Name : Sakshi Kashyap 
+# Lab 2: Interactive Portfolio Enhancements 
+
+## 1. Project Information
+Name: Sakshi Kashyap 
+Student ID: Sakshi Kashyap 0248
+Target Grade:Grade 3 
+Git Repository Link: 
+Implemented Features:
+Feedback Form: 
+Accessible feedback form with real-time validation 
+Live character counter (0/15)
+Accessible error messages 
+Temporary submission confirmation
+
+## 2. Feature Evidence
+
+Figure 1: Normal: neutral border before the user interacts 
+
+Figure 2: Error : a strong visible border after submitting invalid input, with a written error message. 
+
+Figure 3: Valid : green visible border after submitting valid input, with a thank you message with the user's name, before automatic reset. 
+
+## 3. Code Explanation
+
+The main functions are : `validateFullName()`, `validateEmail()`, `validateTopic()`, `validateComments()`, and `validateWebsite()`(with helper `isValidEmail()`.
+
+The DOM update helper: setError(element, message), setSuccess(element),handle the visual state changes by toggling .error and .success classes on .input-control and updating the .error text element. updateCharCount which updates the live character counter and resetForm() clears all inputs and validation states.
+
+How an event leads to visible page update:
+When user types in the textarea in the comment field, an input event triggers updateCharCount(),which updates #char-count with the current length and toggles the .valid class at 15 characters. 
+When the user presses/clicks on the submit button, it triggers the submit event listener, which calls e.preventDefault(), runs all validation functions, and displays “Thank you for your feedback, [Name]!” in #form-status for four seconds if all fields pass, meaning are filled correctly. 
+
+
+## 4. Problem Solving
+Problem: Refactoring validateInputs() into modular field functions 
+In my previous code I placed all field checks inside a single large function validateInputs(), which had a lot of if statements, and it worked technically.
+But with many if statements, the function became harder to read, and find faults in the code.
+In order to fix the poor structural design I implemented what was written in the lab instruction, I divided the validateInputs()function into modular field functions ex. validateEmail(), which are easier to read, understand and debug. 
+
+## 5. Reflection
+
+The interaction that I am most confident about is Clear button interaction. When the user presses on the Clear button, it triggers a click event, which leads to  DOM updates, calling the restForm() function to clear all the input values, remove the classes .error and .success, and reset the character counter.
+
+My Git history shows a step by step development for the solutions of this lab. I started by adding a feedback section to my main, adding CSS to design the layout of the feedback form. Added a js file, implemented a valid function for the feedback fields. After trial and error and some structural change I had the final result. 
+
+If I had more development sessions, I would like to add visual icons inside the fields, such as a green checkmark that appears with the green border for when the input is valid. 
+I would also like to add an extra rating feature, where the user can rate their experience of the website or the feedback form with emojis. The user would be able to drag a slide to the befitting emoji icon which matches their experience. 
+
+
+ 
