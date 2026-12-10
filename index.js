@@ -1,14 +1,15 @@
 const form = document.getElementById('form');
-const fullname = document.getElementById('fullname')
+const fullname = document.getElementById('fullname');
 const email = document.getElementById('email');
-const topic = document.getElementById('topic')
+const topic = document.getElementById('topic');
 const comment = document.getElementById('comment');
 const website = document.getElementById('website');
 const clearBtn = document.getElementById('clear-btn');
-const charCount = document.getElementById('char-count')
+const charCount = document.getElementById('char-count');
 const formStatus = document.getElementById('form-status');
 
 const MIN_COMMENT_LENGTH = 15;
+const MAX_COMMENT_LENGTH = 50;
 let statusTimeoutId;
 
 
@@ -36,8 +37,12 @@ const updateCharCount = () => {
     if (!charCount) return;
 
     const length = comment.value.trim().length;
-    charCount.innerText = `${length} / ${MIN_COMMENT_LENGTH} characters minimum`;
-    charCount.classList.toggle('valid', length >= MIN_COMMENT_LENGTH);
+    const isValidLength = length >= MIN_COMMENT_LENGTH && length <= MAX_COMMENT_LENGTH;
+
+    charCount.innerText = `${length} / ${MAX_COMMENT_LENGTH} (min. 15)`;
+    charCount.classList.toggle('valid', isValidLength);
+    charCount.classList.toggle ('invalid', !isValidLength);
+
 };
 
 comment.addEventListener('input', updateCharCount);
@@ -121,7 +126,7 @@ const validateComments = () => {
 
 const validateWebsite = () => {
    const value = website.value.trim();
-    
+
     if(!website.checkValidity()) {
         setError(website, 'Provide a valid URL');
         return false;
@@ -151,8 +156,9 @@ const resetForm = () => {
     resetValidationStates();
 
     if (charCount) {
-        charCount.innerText = `0 / ${MIN_COMMENT_LENGTH} characters minimum`;
+        charCount.innerText = `0 / ${MAX_COMMENT_LENGTH} (min. 15)`;
         charCount.classList.remove('valid');
+        charCount.classList.add('invalid')
     }
 };
 
@@ -185,7 +191,7 @@ form.addEventListener('submit', e => {
     }
 
     const submittedName = fullname.value.trim();
-    formStatus.innerText =  `Thanks for your feedback, ${submittedName}!`
+    formStatus.innerText =  `Thanks for your feedback, ${submittedName}!`;
     formStatus.classList.add('success');
     formStatus.classList.remove('error');
 

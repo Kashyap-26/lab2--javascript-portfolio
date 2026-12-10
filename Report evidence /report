@@ -4,7 +4,7 @@
 Name: Sakshi Kashyap 
 Student ID: Sakshi Kashyap 0248
 Target Grade:Grade 3 
-Git Repository Link: 
+Git Repository Link: https://github.com/Kashyap-26/lab2--javascript-portfolio
 Implemented Features:
 Feedback Form: 
 Accessible feedback form with real-time validation 
@@ -22,7 +22,7 @@ Figure 3: Valid : green visible border after submitting valid input, with a than
 
 ## 3. Code Explanation
 
-The main functions are : `validateFullName()`, `validateEmail()`, `validateTopic()`, `validateComments()`, and `validateWebsite()`(with helper `isValidEmail()`.
+The main functions are : `validateFullName()`, `validateEmail()`, `validateTopic()`, `validateComments()`, and `validateWebsite()`(with helper `isValidEmail()`).
 
 The DOM update helper: setError(element, message), setSuccess(element),handle the visual state changes by toggling .error and .success classes on .input-control and updating the .error text element. updateCharCount which updates the live character counter and resetForm() clears all inputs and validation states.
 

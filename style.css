@@ -354,7 +354,7 @@ th {
   box-sizing: border-box;
 }
 
-.feedback-section h1 {
+.feedback-section h2 {
   color: #2692d5;
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   padding: 20px 10px;
@@ -453,6 +453,14 @@ th {
   margin: 4px 0 2px;
   font-size: 11px;
   text-align: right;
+}
+
+#char-count.invalid {
+   color: #ff3860;
+}
+
+#char-count.valid {
+  color: #09c372;
 }
 
 
